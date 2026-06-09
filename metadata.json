@@ -1,0 +1,5 @@
+{
+  "name": "ComicGen - 科普漫画生成器",
+  "description": "基于 Google Gemini 的智能科普漫画生成工具。输入主题，自动生成分镜脚本与画面，支持多角色与风格定制。",
+  "requestFramePermissions": []
+}
